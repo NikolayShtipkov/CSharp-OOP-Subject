@@ -1,0 +1,7 @@
+Linq(Language Integrated Query) - синтаксис подобен на SQL, което може да прави заявки на всякакви колекции, който имплиментират IEnumerable или IQueryable.
+
+Common IEnumerable types - типовете, който знаем и най често използваме, които имплиментират IEnumerable са - Array, String, List, Dictionary и тн.
+
+Linq to Objects - strings, reflection, file directories, entities and datasets
+
+-- examples

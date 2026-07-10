@@ -1,0 +1,3 @@
+Vowels: 43
+Consonants: 93
+Punctuation: 6
